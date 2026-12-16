@@ -1,0 +1,1 @@
+import type {Movie} from '../types';export async function fetchMovies():Promise<Movie[]>{await new Promise(r=>setTimeout(r,300));return ['肖申克的救赎','霸王别姬','无间道','活着','大话西游','让子弹飞','哪吒之魔童闹海'].map((title,i)=>({id:i+1,title,year:[1994,1993,2002,1994,1995,2010,2025][i],rating:9-i*.1,watched:i%2===0}))}

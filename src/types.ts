@@ -1,0 +1,1 @@
+export interface Movie {id:number;title:string;year:number;rating:number;watched:boolean}export type MovieDraft=Omit<Movie,'id'|'watched'>;export type MovieSummary=Pick<Movie,'title'|'year'>;export const filterWatched=(list:Movie[]):Movie[]=>list.filter(m=>m.watched);export const sortByRating=(list:Movie[]):Movie[]=>[...list].sort((a,b)=>b.rating-a.rating);

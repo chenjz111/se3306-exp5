@@ -1,0 +1,1 @@
+export const movieTitle:string='哪吒之魔童闹海';export const year:number=2025;export const watched:boolean=false;export const tags:string[]=['动画','神话','合家欢'];export type Status='idle'|'loading'|'done';export const formatYear=(y:number):string=>y+' 年';export function topN<T>(list:T[],n:number=3):T[]{return list.slice(0,n)}
